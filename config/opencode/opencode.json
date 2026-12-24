@@ -1,0 +1,31 @@
+{
+  "$schema": "https://opencode.ai",
+  "model": "ollama/deepseek-r1:14b",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama (RTX 5080)",
+      "options": {
+        "baseURL": "http://127.0.0",
+        "apiKey": "ollama"
+      },
+      "models": {
+        "deepseek-r1:8b": {
+          "name": "DeepSeek-R1 8B (Fast - 100% GPU)",
+          "reasoning": true,
+          "tools": true
+        },
+        "deepseek-r1:14b": {
+          "name": "DeepSeek-R1 14B (Balanced - 100% GPU)",
+          "reasoning": true,
+          "tools": true
+        },
+        "deepseek-r1:32b": {
+          "name": "DeepSeek-R1 32B (Heavy - Hybrid GPU/RAM)",
+          "reasoning": true,
+          "tools": true
+        }
+      }
+    }
+  }
+}
