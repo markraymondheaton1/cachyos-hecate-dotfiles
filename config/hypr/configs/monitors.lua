@@ -37,8 +37,8 @@ hl.monitor({
 
 -- Primary workspaces (1-5) on DP-3 (bottom monitor), secondary (6-10) on HDMI-A-1 (top TV)
 for i = 1, 5 do
-    hl.workspace(tostring(i), { monitor = "DP-3", default = (i == 1) })
+    hl.workspace_rule({ workspace = tostring(i), monitor = "DP-3", default = (i == 1) })
 end
 for i = 6, 10 do
-    hl.workspace(tostring(i), { monitor = "HDMI-A-1", default = (i == 6) })
+    hl.workspace_rule({ workspace = tostring(i), monitor = "HDMI-A-1", default = (i == 6) })
 end
