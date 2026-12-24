@@ -76,7 +76,7 @@ hl.bind(mainMod .. " + SHIFT + Q", panel("power")) -- Power Menu
 hl.bind(mainMod .. " + ALT + R", run_script("Refresh.sh")) -- Refresh Waybar, swaync, etc.
 hl.bind(mainMod .. " + ALT + L", run_script("ChangeLayout.sh")) -- Toggle Layout (Master/Dwindle)
 hl.bind(mainMod .. " + CTRL + W", panel("wallpaper")) -- Change Wallpaper
-hl.bind(mainMod .. " + ALT + B", run("pkill -SIGUSR1 waybar")) -- Toggle Waybar Visibility
+hl.bind(mainMod .. " + ALT + B", run_script("CycleBarStyle.sh")) -- Toggle Waybar Visibility
 hl.bind(mainMod .. " + Q", hl.dsp.window.close()) -- Close Active Window
 hl.bind(mainMod .. " + R", run("hyprctl reload")) -- Reload Hyprland
 
