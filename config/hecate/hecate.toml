@@ -40,13 +40,13 @@ dir = "~/Pictures/Screenshots" # where Super+Print and friends save; leave out f
 
 [bar]
 position = "top"  # "top" or "bottom"
-style = "islands" # "islands" (one glass group per section), "floating" (one rounded bar) or "full" (edge to edge)
+style = "full" # "islands" (one glass group per section), "floating" (one rounded bar) or "full" (edge to edge)
 height = 40
 # margin = 6           # space around the bar in px; leave out to match Hyprland's gaps_out
 # monitors = ["DP-1"]  # outputs that get a bar; leave out for all of them
 left = ["launcher", "workspaces", "windows"]
 center = ["clock", "weather"]
-right = ["capslock", "media", "tray", "status", "notifications", "power", "caffeine", "clipboard", "connectivity", "keyboard", "stats", "submap", "title", "volume"]
+right = ["capslock", "media", "tray", "status", "notifications", "power", "caffeine", "clipboard", "connectivity", "keyboard", "gpu", "stats", "submap", "title", "volume"]
 # available: launcher, workspaces, windows, title, clock, media, volume, stats, battery, caffeine, tray,
 #            status, connectivity, keyboard, submap, notifications, clipboard, wallpaper, power
 
