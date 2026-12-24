@@ -29,6 +29,8 @@ btrfs-assistant
 btrfs-progs
 cachy-update
 cachyos-drm-awaiter
+cachyos-gaming-applications
+cachyos-gaming-meta
 cachyos-hello
 cachyos-hooks
 cachyos-kernel-manager
@@ -295,6 +297,7 @@ wallust
 waybar
 wget
 which
+winboat
 wine-staging
 winetricks
 wireplumber
