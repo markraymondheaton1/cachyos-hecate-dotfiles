@@ -242,8 +242,11 @@ ripgrep
 rofi
 rsync
 s-nail
+sane
+sane-airscan
 sddm
 sg3_utils
+simple-scan
 slurp
 smartmontools
 snapper
