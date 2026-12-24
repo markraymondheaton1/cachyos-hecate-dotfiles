@@ -196,6 +196,7 @@ nvtop
 nwg-displays
 nwg-look
 obs-studio
+ocrmypdf
 ollama
 ollama-cuda
 opencl-nvidia

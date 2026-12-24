@@ -225,3 +225,10 @@ bindkey '^[T' insert_datetime                       # Alt+Shift+T
 command -v starship >/dev/null && eval "$(starship init zsh)"
 alias backup-hecate="$HOME/cachyos-hecate-dotfiles/backup.sh"
 alias backup-jakoolit="$HOME/cachyos-jakoolit-dotfiles/backup.sh"
+
+# Convert scanned image PDFs into searchable text PDFs (usage: ocrpdf scan.pdf)
+ocrpdf() {
+  local in="$1"
+  local out="${in%.pdf}-ocr.pdf"
+  ocrmypdf --skip-text --deskew --clean "$in" "$out" && echo "Created searchable PDF: $out"
+}
