@@ -6,13 +6,6 @@
 --
 -- 🚀 MONITORS CONFIGURATION
 -- -----------------------------------------
--- 📚 Wiki: https://wiki.hypr.land/Configuring/Monitors/
--- syntax monitor = name, resolution, position, scale
--- 💡 Quick Tips:
---    - Define monitor resolutions, scaling, and positions.
---    - Example: `monitor = eDP-1,1920x1080@60,0x0,1`
---    - Ensure names match `hyprctl monitors` output.
--- -----------------------------------------
 
 hl.monitor({
     output = "HDMI-A-1",
@@ -41,3 +34,11 @@ hl.monitor({
     sdrbrightness = 1.35,
     sdrsaturation = 1.35,
 })
+
+-- Primary workspaces (1-5) on DP-3 (bottom monitor), secondary (6-10) on HDMI-A-1 (top TV)
+for i = 1, 5 do
+    hl.workspace(tostring(i), { monitor = "DP-3", default = (i == 1) })
+end
+for i = 6, 10 do
+    hl.workspace(tostring(i), { monitor = "HDMI-A-1", default = (i == 6) })
+end
