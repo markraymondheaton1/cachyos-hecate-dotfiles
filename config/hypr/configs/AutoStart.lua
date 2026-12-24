@@ -33,6 +33,9 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("uwsm app -- /usr/bin/kdeconnectd")
 	hl.exec_cmd("uwsm app -- kdeconnect-indicator")
 
+	-- Set DP-3 as primary display for XWayland games/apps
+	hl.exec_cmd("xrandr --output DP-3 --primary")
+
 	-- Polkit auth agent
 	hl.exec_cmd("uwsm app -- /usr/lib/polkit-kde-authentication-agent-1")
 end)
