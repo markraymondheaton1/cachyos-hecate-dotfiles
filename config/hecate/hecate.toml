@@ -45,7 +45,7 @@ height = 40
 # margin = 6           # space around the bar in px; leave out to match Hyprland's gaps_out
 # monitors = ["DP-1"]  # outputs that get a bar; leave out for all of them
 left = ["launcher", "workspaces", "windows"]
-center = ["clock"]
+center = ["clock", "weather"]
 right = ["capslock", "media", "tray", "status", "notifications", "power", "caffeine", "clipboard", "connectivity", "keyboard", "stats", "submap", "title", "volume"]
 # available: launcher, workspaces, windows, title, clock, media, volume, stats, battery, caffeine, tray,
 #            status, connectivity, keyboard, submap, notifications, clipboard, wallpaper, power
@@ -121,11 +121,11 @@ right = []
 twelve_hour = true
 
 [desktop.weather]
-location = ""    # city name; empty = guess from IP address
-units = "metric" # or "imperial"
+location = "Avis, Pennsylvania"
+units = "imperial"
 
 [desktop.github]
-user = "Nurysso"
+user = "markraymondheaton1"
 # token_file = "/path/to/token"   # token with read:user scope only
 
 [desktop.apps]
