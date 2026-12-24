@@ -30,7 +30,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("uwsm app -- hypridle")
 
 	-- KDE Connect (Samsung Galaxy integration)
-	hl.exec_cmd("uwsm app -- /usr/lib/kdeconnectd")
+	hl.exec_cmd("uwsm app -- /usr/bin/kdeconnectd")
 	hl.exec_cmd("uwsm app -- kdeconnect-indicator")
 
 	-- Polkit auth agent
