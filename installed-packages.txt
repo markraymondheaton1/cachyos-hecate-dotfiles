@@ -90,6 +90,7 @@ foomatic-db-nonfree-ppds
 foomatic-db-ppds
 fprintd
 fsarchiver
+fuse2
 fzf
 gamemode
 ghostscript
@@ -127,6 +128,7 @@ ipp-usb
 iwd
 jfsutils
 kde-gtk-config
+kdeconnect
 kitty
 kvantum
 kvantum-theme-materia

@@ -28,3 +28,6 @@ require("configs.WindowRules")
 require("configs.animations")
 require("configs.AutoStart")
 require("configs.keybinds")
+
+-- HyprMod managed settings
+require("hyprland-gui")

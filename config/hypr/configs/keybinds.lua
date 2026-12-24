@@ -235,3 +235,4 @@ hl.bind("XF86Rfkill", run_script("AirplaneMode.sh"), { locked = true })
 hl.bind(mainMod .. " + SHIFT + A", app("xdg-open http://localhost:8080")) -- Open WebUI
 hl.bind(mainMod .. " + SHIFT + O", app("opencode-desktop")) -- OpenCode Desktop
 hl.bind(mainMod .. " + ALT + O", app("kitty -e opencode")) -- OpenCode CLI
+hl.bind(mainMod .. " + M", app("google-chrome-stable --app=https://google.com")) -- Google Messages
