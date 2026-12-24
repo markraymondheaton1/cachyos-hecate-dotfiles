@@ -167,3 +167,44 @@ hl.window_rule({
     float = true,
     match = { initial_class = "^(shotcut)$", initial_title = "^(Projects Folder)$" },
 })
+
+-- Custom Floating App Rules (Windy Radar, Google Messages, Scanner, OpenCode, KDE Connect)
+hl.window_rule({
+    name   = "windowrule-windy-radar",
+    float  = true,
+    center = true,
+    size   = { "monitor_w*0.75", "monitor_h*0.80" },
+    match  = { initial_title = ".*Windy.*" },
+})
+
+hl.window_rule({
+    name   = "windowrule-google-messages",
+    float  = true,
+    center = true,
+    size   = { "monitor_w*0.65", "monitor_h*0.80" },
+    match  = { initial_title = ".*Messages for web.*" },
+})
+
+hl.window_rule({
+    name   = "windowrule-simple-scan",
+    float  = true,
+    center = true,
+    size   = { "monitor_w*0.55", "monitor_h*0.75" },
+    match  = { class = "^(simple-scan|org\\.gnome\\.SimpleScan)$" },
+})
+
+hl.window_rule({
+    name   = "windowrule-opencode-desktop",
+    float  = true,
+    center = true,
+    size   = { "monitor_w*0.75", "monitor_h*0.85" },
+    match  = { class = ".*opencode.*" },
+})
+
+hl.window_rule({
+    name   = "windowrule-kdeconnect",
+    float  = true,
+    center = true,
+    size   = { "monitor_w*0.50", "monitor_h*0.65" },
+    match  = { class = "^(org\\.kde\\.kdeconnect\\..*)$" },
+})
