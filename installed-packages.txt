@@ -286,6 +286,7 @@ unzip
 upower
 usb_modeswitch
 usbutils
+uwsm
 vim
 vimix-cursors
 vlc-plugins-all
