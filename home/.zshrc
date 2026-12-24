@@ -224,3 +224,4 @@ bindkey '^[T' insert_datetime                       # Alt+Shift+T
 # ── Prompt ─────────────────────────────────────────────────────
 command -v starship >/dev/null && eval "$(starship init zsh)"
 alias backup-hecate="$HOME/cachyos-hecate-dotfiles/backup.sh"
+alias backup-jakoolit="$HOME/cachyos-jakoolit-dotfiles/backup.sh"

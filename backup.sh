@@ -5,7 +5,7 @@ REPO="$HOME/cachyos-hecate-dotfiles"
 mkdir -p "$REPO/config" "$REPO/home" "$REPO/system/sddm.conf.d" "$REPO/system/systemd/ollama.service.d"
 
 # 1. Core Desktop & AI Configs (~/.config)
-for dir in hypr kitty opencode fastfetch; do
+for dir in hypr kitty opencode fastfetch quickshell hecate; do
   if [ -d "$HOME/.config/$dir" ]; then
     rm -rf "$REPO/config/$dir"
     cp -r "$HOME/.config/$dir" "$REPO/config/$dir"
