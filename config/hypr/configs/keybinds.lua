@@ -22,6 +22,11 @@ local function run(cmd, window_rules)
 	return hl.dsp.exec_cmd(cmd, window_rules)
 end
 
+-- Runs a GUI/terminal app inside an isolated UWSM systemd scope
+local function app(cmd, window_rules)
+	return hl.dsp.exec_cmd("uwsm app -- " .. cmd, window_rules)
+end
+
 -- Calls one of the shell's global shortcuts (see ~/.config/quickshell/shell.qml).
 -- They go straight to the running shell, with no qs process started per key press.
 local function shell(name)
@@ -77,12 +82,12 @@ hl.bind(mainMod .. " + R", run("hyprctl reload")) -- Reload Hyprland
 
 --/ Applications
 hl.bind(mainMod .. " + D", panel("launcher")) -- App Launcher
-hl.bind(mainMod .. " + B", run_script("System-apps.sh browser")) -- Launch Browser
-hl.bind(mainMod .. " + C", run("code")) -- Launch VSCode
-hl.bind(mainMod .. " + E", run("dolphin")) -- Launch Dolphin File Manager
-hl.bind(mainMod .. " + Return", run_script("System-apps.sh term")) -- Launch Terminal
+hl.bind(mainMod .. " + B", app(Scripts .. "/System-apps.sh browser")) -- Launch Browser
+hl.bind(mainMod .. " + C", app("code")) -- Launch VSCode
+hl.bind(mainMod .. " + E", app("dolphin")) -- Launch Dolphin File Manager
+hl.bind(mainMod .. " + Return", app(Scripts .. "/System-apps.sh term")) -- Launch Terminal
 hl.bind(mainMod .. " + SHIFT + Return", run_script("Dropterminal.sh kitty -e zsh")) -- Dropdown Terminal
-hl.bind(mainMod .. " + H", run(os.getenv("HOME") .. "/.local/bin/hecate-settings")) -- Settings
+hl.bind(mainMod .. " + H", app(os.getenv("HOME") .. "/.local/bin/hecate-settings")) -- Settings
 -- SUPER + Space: Launch or kill Aoiler
 hl.bind(mainMod .. " + Space", run(Scripts .. "/Aoiler.sh"))
 
@@ -91,7 +96,7 @@ hl.bind(mainMod .. " + A", hl.dsp.workspace.toggle_special("aoiler"))
 
 hl.bind(mainMod .. " + ALT + E", panel("emoji")) -- Emoji Picker
 hl.bind(mainMod .. " + V", panel("clipboard")) -- Clipboard Manager
-hl.bind(mainMod .. " + SHIFT + V", run("pavucontrol")) -- Audio Control
+hl.bind(mainMod .. " + SHIFT + V", app("pavucontrol")) -- Audio Control
 hl.bind(mainMod .. " + SHIFT + N", panel("notifications")) -- Notification Panel
 hl.bind(mainMod .. " + N", panel("connectivity")) -- Wi-Fi & Bluetooth
 hl.bind(mainMod .. " + ALT + C", run("hyprpicker -a")) -- Color Picker (copies to clipboard)
@@ -227,6 +232,6 @@ hl.bind("XF86Sleep", run("systemctl suspend"), { locked = true })
 hl.bind("XF86Rfkill", run_script("AirplaneMode.sh"), { locked = true })
 
 --/ Local AI (Ollama / Open WebUI / OpenCode)
-hl.bind(mainMod .. " + SHIFT + A", run("xdg-open http://localhost:8080")) -- Open WebUI
-hl.bind(mainMod .. " + SHIFT + O", run("opencode-desktop")) -- OpenCode Desktop
-hl.bind(mainMod .. " + SHIFT + C", run("kitty -e opencode")) -- OpenCode CLI
+hl.bind(mainMod .. " + SHIFT + A", app("xdg-open http://localhost:8080")) -- Open WebUI
+hl.bind(mainMod .. " + SHIFT + O", app("opencode-desktop")) -- OpenCode Desktop
+hl.bind(mainMod .. " + ALT + O", app("kitty -e opencode")) -- OpenCode CLI
