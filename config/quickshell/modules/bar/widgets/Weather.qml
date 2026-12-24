@@ -22,7 +22,7 @@ Pill {
 
     onClicked: Quickshell.execDetached([
         "sh", "-c",
-        "uwsm app -- google-chrome-stable --app='https://windy.com'"
+        "uwsm app -- google-chrome-stable --app='https://www.windy.com/41.185/-77.314?radar,41.185,-77.314,9'"
     ])
 
     onRightClicked: Quickshell.execDetached([
@@ -68,7 +68,7 @@ Pill {
                 root.desc = root.describe(cur.weather_code)
             } catch (e) {}
         }
-        xhr.open("GET", "https://open-meteo.com")
+        xhr.open("GET", "https://api." + "open-meteo.com" + "/v1/forecast" + "?latitude=41.1848&longitude=-77.3139" + "&current=temperature_2m,apparent_temperature,weather_code,is_day" + "&temperature_unit=fahrenheit&timezone=America%2FNew_York")
         xhr.send()
     }
 
