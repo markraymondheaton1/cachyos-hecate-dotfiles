@@ -16,7 +16,7 @@ services:
       LANGUAGE: English
       USER_PORTS: "7148"
       HOST_PORTS: "7149"
-      ARGUMENTS: "-qmp tcp:0.0.0.0:7149,server,wait=off -device usb-host,vendorid=0x18d1,productid=0x2d03"
+      ARGUMENTS: "-qmp tcp:0.0.0.0:7149,server,wait=off -device qemu-xhci,id=tryx_xhci -device usb-host,bus=tryx_xhci.0,hostbus=8,hostport=10.1"
     cap_add:
       - NET_ADMIN
     privileged: true
