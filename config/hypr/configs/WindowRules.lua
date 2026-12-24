@@ -212,6 +212,7 @@ hl.window_rule({
 -- WinBoat & TRYX Kanali (FreeRDP)
 hl.window_rule({
     name   = "windowrule-winboat",
+    workspace = "5 silent",
     float  = true,
     center = true,
     size   = { "monitor_w*0.65", "monitor_h*0.75" },

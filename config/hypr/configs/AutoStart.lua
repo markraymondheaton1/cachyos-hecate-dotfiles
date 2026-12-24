@@ -36,6 +36,9 @@ hl.on("hyprland.start", function()
 	-- Set DP-3 as primary display for XWayland games/apps
 	hl.exec_cmd("xrandr --output DP-3 --primary")
 
+	-- WinBoat (TRYX Panorama 360 Kanali background VM)
+	hl.exec_cmd("uwsm app -- /opt/winboat/winboat")
+
 	-- Polkit auth agent
 	hl.exec_cmd("uwsm app -- /usr/lib/polkit-kde-authentication-agent-1")
 end)
