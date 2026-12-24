@@ -208,3 +208,20 @@ hl.window_rule({
     size   = { "monitor_w*0.50", "monitor_h*0.65" },
     match  = { class = "^(org\\.kde\\.kdeconnect\\..*)$" },
 })
+
+-- WinBoat & TRYX Kanali (FreeRDP)
+hl.window_rule({
+    name   = "windowrule-winboat",
+    float  = true,
+    center = true,
+    size   = { "monitor_w*0.65", "monitor_h*0.75" },
+    match  = { class = ".*winboat.*" },
+})
+
+hl.window_rule({
+    name   = "windowrule-kanali-rdp",
+    float  = true,
+    center = true,
+    size   = { "monitor_w*0.75", "monitor_h*0.85" },
+    match  = { class = ".*xfreerdp.*" },
+})
