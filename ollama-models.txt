@@ -1,5 +1,5 @@
 NAME                       ID              SIZE      MODIFIED     
 nomic-embed-text:latest    0a109f422b47    274 MB    12 hours ago    
-deepseek-r1:32b            edba8017331d    19 GB     15 hours ago    
+deepseek-r1:32b            edba8017331d    19 GB     16 hours ago    
 deepseek-r1:8b             6995872bfe4c    5.2 GB    16 hours ago    
 deepseek-r1:14b            c333b7232bdb    9.0 GB    16 hours ago    
