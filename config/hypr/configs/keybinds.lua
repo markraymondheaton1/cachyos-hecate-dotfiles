@@ -236,4 +236,4 @@ hl.bind(mainMod .. " + SHIFT + A", app("xdg-open http://localhost:8080")) -- Ope
 hl.bind(mainMod .. " + SHIFT + O", app("opencode-desktop")) -- OpenCode Desktop
 hl.bind(mainMod .. " + ALT + O", app("kitty -e opencode")) -- OpenCode CLI
 hl.bind(mainMod .. " + M", app("google-chrome-stable --app=https://messages.google.com/web")) -- Google Messages
-hl.bind(mainMod .. " + ALT + K", app("/opt/winboat/resources/guest_server/winboat_guest_server.exe")) -- WinBoat (TRYX Kanali)
+hl.bind(mainMod .. " + ALT + K", app("/opt/winboat/winboat")) -- WinBoat (TRYX Kanali)
