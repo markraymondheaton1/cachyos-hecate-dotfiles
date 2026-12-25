@@ -5,6 +5,8 @@ alsa-firmware
 alsa-plugins
 alsa-utils
 amd-ucode
+android-tools
+android-udev
 awesome-terminal-fonts
 awww
 base
@@ -123,6 +125,7 @@ hyprpicker
 hyprpolkitagent
 hyprsunset
 inetutils
+innoextract
 inter-font
 ipp-usb
 iwd
@@ -186,9 +189,11 @@ networkmanager
 networkmanager-openvpn
 nfs-utils
 nilfs-utils
+nodejs
 noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
+npm
 nss-mdns
 nvidia-settings
 nvidia-utils
@@ -233,6 +238,7 @@ qs
 qt5-quickcontrols2
 qt5ct
 qt6-5compat
+qt6-serialport
 qt6-virtualkeyboard
 qt6ct-kde
 quickshell
