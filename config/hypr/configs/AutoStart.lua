@@ -41,4 +41,7 @@ hl.on("hyprland.start", function()
 
 	-- Polkit auth agent
 	hl.exec_cmd("uwsm app -- /usr/lib/polkit-kde-authentication-agent-1")
+
+        -- Allow root GUI apps (GParted) on Wayland
+	hl.exec_cmd("xhost +si:localuser:root")
 end)
