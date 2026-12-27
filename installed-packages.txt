@@ -104,6 +104,7 @@ gnome-system-monitor
 google-chrome
 gpart
 gparted
+gptfdisk
 grim
 gsfonts
 gst-libav
@@ -309,6 +310,7 @@ uwsm
 ventoy-bin
 vim
 vimix-cursors
+vlc
 vlc-plugins-all
 vulkan-icd-loader
 wallust

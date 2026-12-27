@@ -15,9 +15,9 @@
 
 hl.env({
 	"XCURSOR_THEME,Vimix-cursors",
-	"XCURSOR_SIZE,30",
+	"XCURSOR_SIZE,45",
 	"HYPRCURSOR_THEME,Vimix-cursors",
-	"HYPRCURSOR_SIZE,30",
+	"HYPRCURSOR_SIZE,45",
 })
 
-hl.exec_once("hyprctl setcursor Vimix-cursors 24")
+hl.exec_once("hyprctl setcursor Vimix-cursors 45")
