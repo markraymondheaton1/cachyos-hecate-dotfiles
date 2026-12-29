@@ -4,6 +4,7 @@ google-chrome
 gtk-engine-murrine
 hyprmod
 medifier-git
+nct6687d-dkms-git
 ocrmypdf
 python-fpdf2
 python-hyprland-config

@@ -40,6 +40,7 @@ cachyos-keyring
 cachyos-micro-settings
 cachyos-mirrorlist
 cachyos-packageinstaller
+cachyos-plymouth-bootanimation
 cachyos-rate-mirrors
 cachyos-settings
 cachyos-snapper-support
@@ -63,6 +64,7 @@ cups-pdf
 device-mapper
 diffutils
 discord
+dkms
 dmidecode
 dmraid
 dnsmasq
@@ -186,6 +188,7 @@ mpv-mpris
 mtools
 nano
 nano-syntax-highlighting
+nct6687d-dkms-git
 neovim
 netctl
 network-manager-applet
@@ -226,6 +229,7 @@ pipewire-pulse
 pkgfile
 playerctl
 plocate
+plymouth
 pokemon-colorscripts-git
 polkit-kde-agent
 poppler-glib
@@ -247,6 +251,7 @@ qt6-serialport
 qt6-virtualkeyboard
 qt6ct-kde
 quickshell
+ranger
 realtime-privileges
 rebuild-detector
 reflector

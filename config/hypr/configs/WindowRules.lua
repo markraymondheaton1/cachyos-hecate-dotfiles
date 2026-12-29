@@ -226,3 +226,4 @@ hl.window_rule({
     size   = { "monitor_w*0.75", "monitor_h*0.85" },
     match  = { class = ".*xfreerdp.*" },
 })
+hl.window_rule({ float = true, match = { class = "rofi" } })

@@ -45,7 +45,7 @@ height = 40
 # margin = 6           # space around the bar in px; leave out to match Hyprland's gaps_out
 # monitors = ["DP-1"]  # outputs that get a bar; leave out for all of them
 left = ["launcher", "workspaces", "windows"]
-center = ["clock", "weather"]
+center = ["clock", "weather", "keybinds"]
 right = ["capslock", "micmute", "media", "tray", "status", "notifications", "caffeine", "clipboard", "connectivity", "keyboard", "ollama", "gpu", "stats", "submap", "title", "volume", "power"]
 # available: launcher, workspaces, windows, title, clock, media, volume, stats, battery, caffeine, tray,
 #            status, connectivity, keyboard, submap, notifications, clipboard, wallpaper, power
@@ -74,6 +74,10 @@ max_title = 48
 [widgets.clock]
 time = "hh:mm"     # Qt date formats; click the clock for a calendar
 date = "ddd d MMM" # "" hides the date
+
+[widgets.keybinds]
+color = "on_primary_container"
+background = "primary_container"
 
 [widgets.media]
 max_title = 32
