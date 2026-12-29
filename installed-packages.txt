@@ -132,6 +132,7 @@ hyprpolkitagent
 hyprsunset
 inetutils
 innoextract
+inotify-tools
 inter-font
 ipp-usb
 iwd

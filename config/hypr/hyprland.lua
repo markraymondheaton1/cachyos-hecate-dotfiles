@@ -22,6 +22,7 @@ hl.config({
 require("functions")
 require("gestures")
 require("input")
+require("configs.ENVariables")
 require("configs.monitors")
 require("configs.decorations")
 require("configs.WindowRules")
