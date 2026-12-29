@@ -43,10 +43,10 @@ position = "top"  # "top" or "bottom"
 style = "full" # "islands" (one glass group per section), "floating" (one rounded bar) or "full" (edge to edge)
 height = 40
 # margin = 6           # space around the bar in px; leave out to match Hyprland's gaps_out
-# monitors = ["DP-1"]  # outputs that get a bar; leave out for all of them
+monitors = ["DP-1", "HDMI-A-1"]  # outputs that get a bar; leave out for all of them
 left = ["launcher", "workspaces", "windows"]
 center = ["clock", "weather", "keybinds"]
-right = ["capslock", "micmute", "media", "tray", "status", "notifications", "caffeine", "clipboard", "connectivity", "keyboard", "ollama", "gpu", "stats", "submap", "title", "volume", "power"]
+right = ["capslock", "media", "ollama", "gpu", "stats", "tray", "status", "notifications", "caffeine", "clipboard", "connectivity", "volume", "power"]
 # available: launcher, workspaces, windows, title, clock, media, volume, stats, battery, caffeine, tray,
 #            status, connectivity, keyboard, submap, notifications, clipboard, wallpaper, power
 
@@ -114,9 +114,9 @@ background = "#2b1a1a"
 [widgets.wallpaper]
 
 [desktop]
-monitor = ""                         # output name such as "HDMI-A-1"; empty = first monitor
-left = []
-right = []
+monitor = "DP-1"                         # output name such as "HDMI-A-1"; empty = first monitor
+left = ["clock", "weather", "system"]
+right = ["updates", "network", "github"]
 # available: clock, weather, audio, system, github, apps, keybinds, todo, updates, network
 
 # Every desktop card also accepts color and background.
@@ -150,7 +150,7 @@ interval = 60  # minutes between checks
 packages = 5   # packages listed
 news = true    # Arch news headlines
 news_count = 3
-# command = "kitty -e ~/.config/hecate/scripts/install-updates.sh"   # what the Update button runs
+command = "kitty -e cachy-update"
 
 [desktop.network]
 seconds = 60 # how much history the graph shows

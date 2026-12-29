@@ -18,6 +18,7 @@ hl.on("hyprland.start", function()
 	-- Startup applets
 	hl.exec_cmd("uwsm app -- nm-applet --indicator")
 	hl.exec_cmd("uwsm app -- blueman-applet")
+	hl.exec_cmd("uwsm app -- arch-update --tray")
 
 	-- Hecate startup (delayed)
 	hl.exec_cmd("uwsm app -- bash -c 'sleep 2 && " .. localBin .. "/hecate startup 2>&1 | tee /tmp/hecate-startup.log'")
@@ -34,7 +35,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("uwsm app -- kdeconnect-indicator")
 
 	-- Set DP-3 as primary display for XWayland games/apps
-	hl.exec_cmd("xrandr --output DP-3 --primary")
+	hl.exec_cmd("xrandr --output DP-1 --primary")
 
 	-- WinBoat (TRYX Panorama 360 Kanali background VM)
 	hl.exec_cmd("uwsm app -- /opt/winboat/winboat")

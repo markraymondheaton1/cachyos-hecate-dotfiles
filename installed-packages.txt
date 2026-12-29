@@ -251,7 +251,7 @@ qt6-5compat
 qt6-serialport
 qt6-virtualkeyboard
 qt6ct-kde
-quickshell
+quickshell-git
 ranger
 realtime-privileges
 rebuild-detector
@@ -275,7 +275,6 @@ starship
 steam
 sudo
 swappy
-swaync
 sysfsutils
 sysstat
 system-config-printer
@@ -333,6 +332,7 @@ wlogout
 wpa_supplicant
 xarchiver
 xdg-desktop-portal-hyprland
+xdg-terminal-exec
 xdg-user-dirs
 xfsprogs
 xl2tpd
