@@ -61,6 +61,7 @@ cuda
 cups
 cups-filters
 cups-pdf
+deepin-editor
 device-mapper
 diffutils
 discord
