@@ -8,12 +8,12 @@ BACKUP_DIR="$HOME/.config-backup-$STAMP"
 echo "Backing up existing configs to $BACKUP_DIR..."
 mkdir -p "$BACKUP_DIR" "$HOME/.config"
 
-for dir in hypr kitty opencode fastfetch; do
+for dir in hypr kitty opencode fastfetch quickshell hecate uwsm; do
   [ -d "$HOME/.config/$dir" ] && mv "$HOME/.config/$dir" "$BACKUP_DIR/$dir"
   [ -d "$REPO/config/$dir" ] && cp -r "$REPO/config/$dir" "$HOME/.config/$dir"
 done
 
-for file in .zshrc .zprofile; do
+for file in .zshrc .zprofile .gitconfig; do
   [ -f "$HOME/$file" ] && cp -f "$HOME/$file" "$BACKUP_DIR/$file"
   [ -f "$REPO/home/$file" ] && cp -f "$REPO/home/$file" "$HOME/$file"
 done
