@@ -232,3 +232,4 @@ ocrpdf() {
   local out="${in%.pdf}-ocr.pdf"
   ocrmypdf --skip-text --deskew --clean "$in" "$out" && echo "Created searchable PDF: $out"
 }
+alias sync-hecate="git -C ~/cachyos-hecate-dotfiles fetch origin && git -C ~/cachyos-hecate-dotfiles reset --hard origin/main && ~/cachyos-hecate-dotfiles/restore.sh && hyprctl reload && (pkill -x quickshell; quickshell & disown)"
