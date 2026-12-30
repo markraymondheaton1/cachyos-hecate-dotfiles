@@ -6,7 +6,7 @@ services:
     image: ghcr.io/dockur/windows:6.05
     container_name: WinBoat
     environment:
-      VERSION: custom
+      VERSION: "11"
       RAM_SIZE: 6G
       CPU_CORES: "4"
       DISK_SIZE: 40G
@@ -30,6 +30,7 @@ services:
     restart: on-failure
     volumes:
       - /home/usr/winboat:/storage
+      - /dev/sr0:/custom.iso
       - ${HOME}:/shared
       - /dev/bus/usb:/dev/bus/usb
       - ./oem:/oem

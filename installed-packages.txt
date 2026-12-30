@@ -61,7 +61,6 @@ cuda
 cups
 cups-filters
 cups-pdf
-deepin-editor
 device-mapper
 diffutils
 discord
@@ -201,6 +200,7 @@ networkmanager
 networkmanager-openvpn
 nfs-utils
 nilfs-utils
+noctalia-qs
 nodejs
 noto-fonts
 noto-fonts-cjk
@@ -255,7 +255,6 @@ qt6-5compat
 qt6-serialport
 qt6-virtualkeyboard
 qt6ct-kde
-quickshell-git
 ranger
 realtime-privileges
 rebuild-detector
@@ -331,7 +330,6 @@ winboat
 wine-staging
 winetricks
 wireplumber
-wl-clipboard
 wlogout
 wpa_supplicant
 xarchiver

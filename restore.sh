@@ -17,6 +17,9 @@ mkdir -p "$HOME/.config/winboat" "$HOME/.winboat"
 [ -f "$REPO/winboat/config.json" ] && cp -f "$REPO/winboat/config.json" "$HOME/.config/winboat/config.json"
 [ -f "$REPO/winboat/docker-compose.yml" ] && cp -f "$REPO/winboat/docker-compose.yml" "$HOME/.winboat/docker-compose.yml"
 
+mkdir -p "$HOME/.local/share/applications"
+[ -f "$REPO/local-share-applications/winboat.desktop" ] && cp -f "$REPO/local-share-applications/winboat.desktop" "$HOME/.local/share/applications/winboat.desktop"
+
 for file in .zshrc .zprofile .gitconfig; do
   [ -f "$HOME/$file" ] && cp -f "$HOME/$file" "$BACKUP_DIR/$file"
   [ -f "$REPO/home/$file" ] && cp -f "$REPO/home/$file" "$HOME/$file"
