@@ -15,6 +15,7 @@ python-hyprland-state
 qs
 qt5-connectivity
 qt6ct-kde
+quickshell-git
 ttf-victor-mono
 tyr-bin
 unifetch
