@@ -12,6 +12,11 @@ for dir in hypr kitty opencode fastfetch quickshell hecate uwsm; do
   fi
 done
 
+# 1b. WinBoat Config (excluding Electron cache)
+mkdir -p "$REPO/winboat"
+[ -f "$HOME/.config/winboat/config.json" ] && cp -f "$HOME/.config/winboat/config.json" "$REPO/winboat/config.json"
+[ -f "$HOME/.winboat/docker-compose.yml" ] && cp -f "$HOME/.winboat/docker-compose.yml" "$REPO/winboat/docker-compose.yml"
+
 # 2. Shell & Home Dotfiles
 for file in .zshrc .zprofile .gitconfig; do
   [ -f "$HOME/$file" ] && cp -f "$HOME/$file" "$REPO/home/$file"
