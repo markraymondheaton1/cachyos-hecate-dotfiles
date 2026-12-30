@@ -46,7 +46,7 @@ height = 40
 monitors = ["DP-1"]  # outputs that get a bar; leave out for all of them
 left = ["launcher", "workspaces", "windows"]
 center = ["clock", "weather", "keybinds"]
-right = ["capslock", "media", "ollama", "gpu", "stats", "tray", "status", "notifications", "caffeine", "clipboard", "connectivity", "volume", "power"]
+right = ["capslock", "media", "ollama", "gpu", "stats", "tray", "status", "notifications", "caffeine", "clipboard", "connectivity", "volume", "keyboard", "submap", "title", "power"]
 # available: launcher, workspaces, windows, title, clock, media, volume, stats, battery, caffeine, tray,
 #            status, connectivity, keyboard, submap, notifications, clipboard, wallpaper, power
 

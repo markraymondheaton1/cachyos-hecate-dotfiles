@@ -31,4 +31,4 @@ require("configs.AutoStart")
 require("configs.keybinds")
 
 -- HyprMod managed settings
-require("hyprland-gui")
+require("hyprland_gui")
