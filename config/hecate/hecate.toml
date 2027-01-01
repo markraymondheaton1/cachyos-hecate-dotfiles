@@ -110,7 +110,7 @@ background = "#2b1a1a"
 [widgets.wallpaper]
 
 [desktop]
-monitor = ""                         # output name such as "HDMI-A-1"; empty = first monitor
+monitor = "DP-1"
 left = ["clock", "weather", "audio"]
 right = ["system", "github", "apps"]
 # available: clock, weather, audio, system, github, apps, keybinds, todo, updates, network
@@ -120,12 +120,8 @@ right = ["system", "github", "apps"]
 [desktop.clock]
 twelve_hour = true
 
-[desktop.weather]
-location = ""    # city name; empty = guess from IP address
-units = "metric" # or "imperial"
-
 [desktop.github]
-user = "Nurysso"
+user = "markraymondheaton1"
 # token_file = "/path/to/token"   # token with read:user scope only
 
 [desktop.apps]
