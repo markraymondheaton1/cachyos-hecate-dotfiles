@@ -1,23 +1,9 @@
---  _   _ _____ ____    _  _____ _____
--- | | | | ____/ ___|  / \|_   _| ____|     /\_/\
--- | |_| |  _|| |     / _ \ | | |  _|      ( o.o )
--- |  _  | |__| |___ / ___ \| | | |___      > ^ <
--- |_| |_|_____\____/_/   \_\_| |_____|
---
--- 🚀 CURSOR CONFIGURATION
--- -----------------------------------------
--- 📚 Wiki: https://wiki.hypr.land/FAQ/#how-do-i-change-me-mouse-cursor
---
--- 💡 Quick Tips:
---    - Customize cursor theme, size, and scaling.
---    - Example:  exec-once=hyprctl setcursor [THEME] [SIZE] t
--- -----------------------------------------
+hl.env("XCURSOR_THEME", "Vimix-cursors")
+hl.env("XCURSOR_SIZE", "24")
+hl.env("HYPRCURSOR_THEME", "Vimix-cursors")
+hl.env("HYPRCURSOR_SIZE", "24")
 
-hl.env({
-	"XCURSOR_THEME,Vimix-cursors",
-	"XCURSOR_SIZE,45",
-	"HYPRCURSOR_THEME,Vimix-cursors",
-	"HYPRCURSOR_SIZE,45",
-})
-
-hl.exec_once("hyprctl setcursor Vimix-cursors 45")
+hl.on("hyprland.start", function()
+    hl.exec_cmd("hyprctl setcursor Vimix-cursors 24")
+    hl.exec_cmd("xrdb -merge ~/.Xresources")
+end)

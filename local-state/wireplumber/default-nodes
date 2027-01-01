@@ -1,0 +1,3 @@
+[default-nodes]
+default.configured.audio.source=alsa_input.usb-EMEET_EMEET_SmartCam_C960_4K_30117d6c741105014c5c720c00000000000000015EMEET_SmartCam_C960_4K-03.mono-fallback
+default.configured.audio.sink=alsa_output.usb-Generic_USB_Audio-00.iec958-stereo

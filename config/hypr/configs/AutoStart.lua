@@ -4,46 +4,52 @@
 --- |  _  | |__| |___ / ___ \| | | |___      > ^ <
 --- |_| |_|_____\____/_/   \_\_| |_____|
 ---
---- 🚀 Auto Start CONFIGURATION (UWSM-managed)
+--- 🚀 Auto Start CONFIGURATION
+--- -----------------------------------------
+--- 📚 Wiki: https://wiki.hypr.land/Configuring/Keywords/
+---       exec-once = command will execute only on launch
 --- -----------------------------------------
 
 hl.on("hyprland.start", function()
 	local HOME = os.getenv("HOME")
 	local localBin = HOME .. "/.local/bin"
+	local scriptsDir = HOME .. "/.config/hypr/scripts"
 
-	-- Wallpaper and QuickShell reveal
-	hl.exec_cmd("uwsm app -- " .. HOME .. "/.config/hecate/scripts/start-desktop.sh")
-	hl.exec_cmd("uwsm app -- batsignal")
+	-- Wallpaper and QuickShell (bar, panels, notification daemon): a circle from the middle of the screen reveals them together.
+	hl.exec_cmd(HOME .. "/.config/hecate/scripts/start-desktop.sh")
+	hl.exec_cmd("batsignal")
 
-	-- Startup applets
-	hl.exec_cmd("uwsm app -- nm-applet --indicator")
-	hl.exec_cmd("uwsm app -- blueman-applet")
-	hl.exec_cmd("uwsm app -- arch-update --tray")
+
+	-- Environment sync (Wayland vars)
+	hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
+	hl.exec_cmd("systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
+
+	-- Startup applications
+	hl.exec_cmd("nm-applet --indicator") -- Network Manager
+	hl.exec_cmd("blueman-applet") -- Bluetooth manager
+
 
 	-- Hecate startup (delayed)
-	hl.exec_cmd("uwsm app -- bash -c 'sleep 2 && " .. localBin .. "/hecate startup 2>&1 | tee /tmp/hecate-startup.log'")
+
+	hl.exec_cmd("bash -c 'sleep 2 && " .. localBin .. "/hecate startup 2>&1 | tee /tmp/hecate-startup.log'")
+
 
 	-- Clipboard manager (cliphist)
-	hl.exec_cmd("uwsm app -- wl-paste --type text --watch cliphist store")
-	hl.exec_cmd("uwsm app -- wl-paste --type image --watch cliphist store")
+
+	hl.exec_cmd("wl-paste --type text --watch cliphist store")
+	hl.exec_cmd("wl-paste --type image --watch cliphist store")
+
 
 	-- Lock + idle management
-	hl.exec_cmd("uwsm app -- hypridle")
 
-	-- KDE Connect (Samsung Galaxy integration)
-	hl.exec_cmd("uwsm app -- /usr/bin/kdeconnectd")
-	hl.exec_cmd("uwsm app -- kdeconnect-indicator")
+	hl.exec_cmd("hypridle")
 
-	-- Set DP-3 as primary display for XWayland games/apps
-	hl.exec_cmd("xrandr --output DP-1 --primary")
-
-	-- WinBoat (TRYX Panorama 360 Kanali background VM)
-	hl.exec_cmd("uwsm app -- /opt/winboat/winboat")
 
 	-- Polkit auth agent
-	hl.exec_cmd("uwsm app -- /usr/lib/polkit-kde-authentication-agent-1")
-	hl.exec_cmd("uwsm app -- /usr/bin/gnome-keyring-daemon --start --components=pkcs11,secrets,ssh")
 
-        -- Allow root GUI apps (GParted) on Wayland
-	hl.exec_cmd("xhost +si:localuser:root")
+	hl.exec_cmd("/usr/lib/polkit-kde-authentication-agent-1")
+
+	-- Plugin loader (HyprPM) — disabled
+-- hl.exec_cmd("hyprpm reload -n")
 end)
+
