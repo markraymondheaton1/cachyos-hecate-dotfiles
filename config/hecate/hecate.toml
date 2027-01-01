@@ -3,8 +3,8 @@
 
 [metadata]
 version = "0.6.1  magnificent possum"
-install_date = "2026-12-23"
-last_update = "2026-12-23"
+install_date = "2026-12-31"
+last_update = "2026-12-31"
 repo_url = "https://github.com/Nurysso/Hecate.git"
 
 [theme]
@@ -25,7 +25,7 @@ animation_speed = 1.0 # 2 is twice as fast
 
 [preferences]
 term = "kitty"
-browser = "firefox"
+browser = "google-chrome-stable"
 shell = "zsh"
 profile = "gamer"
 # sddm_switch = "no"  # set when you decline hecate-sddm during an update; remove it to be asked again
@@ -40,13 +40,13 @@ dir = "~/Pictures/Screenshots" # where Super+Print and friends save; leave out f
 
 [bar]
 position = "top"  # "top" or "bottom"
-style = "full" # "islands" (one glass group per section), "floating" (one rounded bar) or "full" (edge to edge)
+style = "islands" # "islands" (one glass group per section), "floating" (one rounded bar) or "full" (edge to edge)
 height = 40
 # margin = 6           # space around the bar in px; leave out to match Hyprland's gaps_out
-monitors = ["DP-1"]  # outputs that get a bar; leave out for all of them
+# monitors = ["DP-1"]  # outputs that get a bar; leave out for all of them
 left = ["launcher", "workspaces", "windows"]
-center = ["clock", "weather", "keybinds"]
-right = ["capslock", "media", "ollama", "gpu", "stats", "tray", "status", "notifications", "caffeine", "clipboard", "connectivity", "volume", "keyboard", "submap", "title", "power"]
+center = ["clock"]
+right = ["media", "tray", "status", "notifications", "power"]
 # available: launcher, workspaces, windows, title, clock, media, volume, stats, battery, caffeine, tray,
 #            status, connectivity, keyboard, submap, notifications, clipboard, wallpaper, power
 
@@ -74,10 +74,6 @@ max_title = 48
 [widgets.clock]
 time = "hh:mm"     # Qt date formats; click the clock for a calendar
 date = "ddd d MMM" # "" hides the date
-
-[widgets.keybinds]
-color = "on_primary_container"
-background = "primary_container"
 
 [widgets.media]
 max_title = 32
@@ -114,9 +110,9 @@ background = "#2b1a1a"
 [widgets.wallpaper]
 
 [desktop]
-monitor = "DP-1"                         # output name such as "HDMI-A-1"; empty = first monitor
-left = ["clock", "weather", "system"]
-right = ["updates", "network", "github"]
+monitor = ""                         # output name such as "HDMI-A-1"; empty = first monitor
+left = ["clock", "weather", "audio"]
+right = ["system", "github", "apps"]
 # available: clock, weather, audio, system, github, apps, keybinds, todo, updates, network
 
 # Every desktop card also accepts color and background.
@@ -125,11 +121,11 @@ right = ["updates", "network", "github"]
 twelve_hour = true
 
 [desktop.weather]
-location = "Avis, Pennsylvania"
-units = "imperial"
+location = ""    # city name; empty = guess from IP address
+units = "metric" # or "imperial"
 
 [desktop.github]
-user = "markraymondheaton1"
+user = "Nurysso"
 # token_file = "/path/to/token"   # token with read:user scope only
 
 [desktop.apps]
@@ -150,7 +146,7 @@ interval = 60  # minutes between checks
 packages = 5   # packages listed
 news = true    # Arch news headlines
 news_count = 3
-command = "kitty -e cachy-update"
+# command = "kitty -e ~/.config/hecate/scripts/install-updates.sh"   # what the Update button runs
 
 [desktop.network]
 seconds = 60 # how much history the graph shows

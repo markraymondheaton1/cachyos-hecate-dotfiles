@@ -8,16 +8,16 @@ import qs.components
 Pill {
     id: root
     widget: "title"
-    readonly property var activeTop: ToplevelManager.activeToplevel
+    readonly property var top: ToplevelManager.activeToplevel
     readonly property int max: cfg.max_title ?? 48
-    readonly property string title: activeTop?.title ?? ""
+    readonly property string title: top?.title ?? ""
 
-    visible: !!activeTop?.activated
+    visible: !!top?.activated
     tooltip: title.length > max ? title : ""
 
     AppIcon {
         anchors.verticalCenter: parent.verticalCenter
-        app: root.activeTop?.appId ?? ""
+        app: root.top?.appId ?? ""
         implicitSize: Theme.px(18)
     }
     StyledText {
