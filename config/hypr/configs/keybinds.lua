@@ -225,3 +225,7 @@ hl.bind("XF86AudioPrev", shell("media-previous"), { locked = true })
 hl.bind("xf86audiostop", shell("media-stop"), { locked = true })
 hl.bind("XF86Sleep", run("systemctl suspend"), { locked = true })
 hl.bind("XF86Rfkill", run_script("AirplaneMode.sh"), { locked = true })
+
+-- Local AI (OpenCode Desktop & CLI)
+hl.bind(mainMod .. " + SHIFT + O", run("opencode-desktop")) -- Launch OpenCode Desktop
+hl.bind(mainMod .. " + SHIFT + A", run("kitty -e opencode")) -- Launch OpenCode CLI
