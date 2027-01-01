@@ -56,6 +56,7 @@ discord
 dmidecode
 dmraid
 dnsmasq
+docker
 dolphin
 dolphin-emu
 dosfstools
