@@ -38,7 +38,7 @@ Pill {
         id: fetchProc
         command: [
             "curl", "-sf", "--max-time", "10",
-            "https://open-meteo.com/v1/forecast?latitude=41.1856&longitude=-77.3144&current=temperature_2m,apparent_temperature,is_day,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph"
+            "https://api.open-meteo.com/v1/forecast?latitude=41.1856&longitude=-77.3144&current=temperature_2m,apparent_temperature,is_day,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph"
         ]
         stdout: SplitParser {
             splitMarker: ""
