@@ -45,7 +45,7 @@ height = 40
 # margin = 6           # space around the bar in px; leave out to match Hyprland's gaps_out
 # monitors = ["DP-1"]  # outputs that get a bar; leave out for all of them
 left = ["launcher", "workspaces", "windows", "hint"]
-center = ["clock"]
+center = ["clock", "capslock"]
 right = ["media", "tray", "status", "notifications", "power"]
 # available: launcher, workspaces, windows, title, clock, media, volume, stats, battery, caffeine, tray,
 #            status, connectivity, keyboard, submap, notifications, clipboard, wallpaper, power
