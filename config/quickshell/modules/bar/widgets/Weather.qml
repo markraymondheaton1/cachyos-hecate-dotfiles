@@ -18,7 +18,7 @@ Pill {
     fg: Config.color(widget, "color", Theme.primary)
     tooltip: tipText
 
-    onClicked: Quickshell.execDetached(["google-chrome-stable", "--app=https://windy.com"])
+    onClicked: Quickshell.execDetached(["google-chrome-stable", "--app=https://www.windy.com/41.186/-77.314?radar,41.186,-77.314,9"])
     onRightClicked: if (!fetchProc.running) fetchProc.running = true
 
     function mapWeather(code, isDay) {
@@ -38,7 +38,7 @@ Pill {
         id: fetchProc
         command: [
             "curl", "-sf", "--max-time", "10",
-            "https://open-meteo.com?latitude=41.1856&longitude=-77.3144&current=temperature_2m,apparent_temperature,is_day,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph"
+            "https://open-meteo.com/v1/forecast?latitude=41.1856&longitude=-77.3144&current=temperature_2m,apparent_temperature,is_day,weather_code,wind_speed_10m&temperature_unit=fahrenheit&wind_speed_unit=mph"
         ]
         stdout: SplitParser {
             splitMarker: ""
