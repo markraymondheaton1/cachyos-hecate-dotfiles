@@ -1,5 +1,5 @@
 NAME                       ID              SIZE      MODIFIED       
-deepseek-r1:32b            edba8017331d    19 GB     5 minutes ago     
-deepseek-r1:14b            c333b7232bdb    9.0 GB    8 minutes ago     
-deepseek-r1:8b             6995872bfe4c    5.2 GB    10 minutes ago    
-nomic-embed-text:latest    0a109f422b47    274 MB    10 minutes ago    
+deepseek-r1:32b            edba8017331d    19 GB     13 minutes ago    
+deepseek-r1:14b            c333b7232bdb    9.0 GB    16 minutes ago    
+deepseek-r1:8b             6995872bfe4c    5.2 GB    17 minutes ago    
+nomic-embed-text:latest    0a109f422b47    274 MB    18 minutes ago    

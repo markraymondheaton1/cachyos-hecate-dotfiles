@@ -230,3 +230,4 @@ hl.bind("XF86Rfkill", run_script("AirplaneMode.sh"), { locked = true })
 hl.bind(mainMod .. " + SHIFT + O", run("opencode-desktop")) -- Launch OpenCode Desktop
 hl.bind(mainMod .. " + SHIFT + A", run("kitty -e opencode")) -- Launch OpenCode CLI
 hl.bind(mainMod .. " + SHIFT + W", run("google-chrome-stable --app=http://localhost:8080")) -- Launch Open WebUI
+hl.bind(mainMod .. " + slash", panel("hint")) -- Toggle Keybind Hints

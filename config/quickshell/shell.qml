@@ -16,6 +16,7 @@ import qs.modules.launcher
 import qs.modules.notifications
 import qs.modules.osd
 import qs.modules.power
+import qs.modules.hint
 import qs.modules.wallpaper
 
 ShellRoot {
@@ -32,6 +33,7 @@ ShellRoot {
     ClipboardHistory {}
     EmojiPicker {}
     WallpaperSelector {}
+    HintPanel {}
 
     // Sets up the shell's layer rules and starts following Hyprland's events
     Component.onCompleted: Hypr.applyRules()

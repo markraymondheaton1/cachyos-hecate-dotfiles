@@ -20,7 +20,7 @@ Singleton {
     property var widgets: ({})
     property string wallpaperDir: normalize({}).wallpaperDir
 
-    readonly property var panels: ["launcher", "control", "notifications", "calendar", "connectivity", "power", "clipboard", "emoji", "wallpaper"]
+    readonly property var panels: ["launcher", "control", "notifications", "calendar", "connectivity", "power", "clipboard", "emoji", "wallpaper", "hint"]
 
     function expand(p) { return String(p).replace(/^~/, home) }
 
