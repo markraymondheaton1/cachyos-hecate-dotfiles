@@ -165,7 +165,9 @@ nss-mdns
 nvidia-settings
 nvidia-utils
 nwg-displays
+ollama-cuda
 opencl-nvidia
+opencode-desktop
 openssh
 os-prober
 pacman-contrib
