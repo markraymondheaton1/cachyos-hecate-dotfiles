@@ -1,18 +1,21 @@
-# CachyOS + Nurysso/Hecate Hyprland Dotfiles
+# CachyOS Hecate Dotfiles
 
-Personal dotfiles and system configuration backups for **CachyOS** running **Nurysso/Hecate Hyprland (Lua)** on AMD Ryzen 9 7950X3D + NVIDIA RTX 5080.
+Personal desktop and local AI configurations for CachyOS with Hyprland on an AMD Ryzen 9 7950X3D and NVIDIA RTX 5080.
 
-## Tracked Configurations
-- **Hyprland (Hecate Lua):** `~/.config/hypr` (`monitors.lua`, `keybinds.lua`, `ENVariables.lua`, `AutoStart.lua`, `WindowRules.lua`)
-- **Terminal & Shell:** `~/.config/kitty`, `~/.config/fastfetch`, `~/.zshrc`, `~/.zprofile`
-- **Local AI Stack:** `~/.config/opencode` (`opencode.json`), Ollama systemd GPU override, and model list (`ollama-models.txt`)
-- **Display Manager:** `/etc/sddm.conf.d/autologin.conf`
-- **Packages:** `installed-packages.txt` & `aur-packages.txt`
+## Tracked Files
 
-## Quick Usage
-- **Backup & Push:** Run `backup-hecate` (or `~/cachyos-hecate-dotfiles/backup.sh`)
-- **Restore on a Fresh Install:**
-  ```bash
-  git clone https://github.com ~/cachyos-hecate-dotfiles
-  ~/cachyos-hecate-dotfiles/restore.sh
+- **Hyprland & Wayland:** `~/.config/hypr`, `~/.config/quickshell`, `~/.config/hecate`, `~/.config/uwsm`
+- **Terminal & Shell:** `~/.config/kitty`, `~/.config/fastfetch`, `~/.config/shell`, `~/.zprofile`, `~/.gitconfig`, `~/.Xresources`
+- **Browser & Audio:** `~/.config/chrome-flags.conf` (VA-API/Wayland), `~/.local/state/wireplumber/default-nodes`
+- **Local AI:** `~/.config/opencode`, Ollama GPU systemd override, `ollama-models.txt`
+- **Packages:** `installed-packages.txt` and `aur-packages.txt`
+- **Display Manager:** Excluded from backups and restores so existing login managers remain untouched.
+
+## Usage
+
+- **Backup & Push:** Run `backup-hecate` (executes `~/Projects/cachyos-hecate-dotfiles/backup.sh`)
+- **Restore:**
+  ```zsh
+  gh repo clone markraymondheaton1/cachyos-hecate-dotfiles ~/Projects/cachyos-hecate-dotfiles
+  ~/Projects/cachyos-hecate-dotfiles/restore.sh
   ```
