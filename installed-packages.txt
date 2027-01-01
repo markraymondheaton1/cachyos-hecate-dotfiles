@@ -249,6 +249,7 @@ wireplumber
 wl-clipboard
 wpa_supplicant
 xdg-desktop-portal-hyprland
+xdg-terminal-exec
 xdg-user-dirs
 xfsprogs
 xl2tpd

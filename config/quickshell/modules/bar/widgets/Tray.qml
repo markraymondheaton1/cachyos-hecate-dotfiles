@@ -5,7 +5,7 @@ import Quickshell.Widgets
 import qs.config
 import qs.components
 
-// System tray: click activates, right-click opens the item's menu, middle-click its secondary action.
+// System tray: click activates (with direct Kitty launch for cachy-update), right-click opens menu.
 Pill {
     widget: "tray"
     interactive: false
@@ -32,11 +32,17 @@ Pill {
                 cursorShape: Qt.PointingHandCursor
                 onClicked: e => {
                     const item = parent.modelData
-                    if (e.button === Qt.MiddleButton) item.secondaryActivate()
-                    else if (e.button === Qt.RightButton || item.onlyMenu) {
+                    const id = (item.id || item.title || "").toLowerCase()
+                    if (e.button === Qt.MiddleButton) {
+                        item.secondaryActivate()
+                    } else if (e.button === Qt.LeftButton && (id.includes("cachy-update") || id.includes("arch-update"))) {
+                        Quickshell.execDetached(["kitty", "-e", "cachy-update"])
+                    } else if (e.button === Qt.RightButton || item.onlyMenu) {
                         const p = parent.QsWindow.window.mapFromItem(parent, 0, Theme.barBottom ? -Theme.gap : parent.height + Theme.barInset + Theme.gap)
                         item.display(parent.QsWindow.window, p.x, p.y)
-                    } else item.activate()
+                    } else {
+                        item.activate()
+                    }
                 }
             }
         }
